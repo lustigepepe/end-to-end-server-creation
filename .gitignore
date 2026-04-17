@@ -1,0 +1,26 @@
+# Terraform
+.terraform
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+terraform.tfstate*
+crash.log
+*.tfvars
+*.tfvars.json
+
+# Ignore sensitive files
+secrets.tfvars
+personal.tfvars
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
